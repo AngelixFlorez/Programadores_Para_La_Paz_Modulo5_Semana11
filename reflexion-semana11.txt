@@ -1,0 +1,9 @@
+Reflexión:
+
+Una plataforma tecnológica que promueve la participación ciudadana necesita una base de datos porque sin ella no sería posible almacenar ni recuperar la información de las causas, los apoyos ni los usuarios. La base de datos es el corazón del sistema: permite que los datos sean persistentes, consultables y organizados.
+
+La autenticación de usuarios es igualmente importante porque garantiza que solo personas registradas puedan crear causas, apoyar iniciativas o acceder a funciones administrativas. Sin autenticación, cualquier persona podría modificar o eliminar información sin control, lo que haría la plataforma insegura y poco confiable.
+
+La protección de la información es un deber ético y legal. Los ciudadanos confían sus datos a la plataforma, y es responsabilidad del desarrollador asegurarse de que esa información no sea expuesta ni utilizada indebidamente. Esto incluye no publicar contraseñas, documentos de identidad ni datos sensibles.
+
+En conjunto, la base de datos, la autenticación y la protección de la información son los pilares que permiten construir una plataforma segura, funcional y confiable para la participación ciudadana.

@@ -1,0 +1,16 @@
+Entidad: Causa
+Campos principales:
+- id (identificador único)
+- titulo (nombre de la causa comunitaria)
+- descripcion (detalle del problema o propuesta)
+- fecha (fecha de creación)
+- usuario_id (identificador de quien creó la causa)
+Propósito: Guardar las causas comunitarias que serán visibles en la plataforma para que los ciudadanos puedan conocerlas y apoyarlas.
+
+Entidad: Apoyo
+Campos principales:
+- id (identificador único)
+- causa_id (referencia a la causa apoyada)
+- usuario_id (identificador de la persona que apoya)
+- fecha (fecha del apoyo)
+Propósito: Registrar los apoyos que recibe cada causa para hacer seguimiento a la participación ciudadana.

@@ -1,0 +1,7 @@
+La interfaz tendría una sección para crear una nueva causa comunitaria con campos para título, descripción y fecha, accesible después de iniciar sesión.
+
+También contaría con una lista de causas disponibles donde los ciudadanos pueden ver todas las causas registradas, leer sus descripciones y conocer la fecha de publicación.
+
+Cada causa tendría un botón de "Apoyar" y un contador numérico que muestre cuántas personas la han apoyado. El contador se actualiza en tiempo real cada vez que alguien hace clic en apoyar.
+
+La interfaz debe ser clara, sencilla y no debe mostrar información privada de los usuarios como contraseñas, correos electrónicos o datos personales.

@@ -1,0 +1,5 @@
+El login es el proceso mediante el cual un usuario ingresa sus credenciales (usuario y contraseña) para demostrar su identidad y obtener acceso a la aplicación. Sin login, cualquier persona podría acceder a funciones privadas sin restricción.
+
+Algunas rutas deben estar protegidas porque pueden contener información privada, registros internos o acciones que no deberían estar disponibles para cualquier persona. Por ejemplo, la administración de causas, los datos de los usuarios o los reportes internos deben ser accesibles solo para usuarios autorizados.
+
+No se deben exponer públicamente contraseñas, documentos de identidad, teléfonos, direcciones, tokens, claves de API ni datos sensibles de la comunidad. La protección de esta información es fundamental para mantener la confianza de los usuarios.
